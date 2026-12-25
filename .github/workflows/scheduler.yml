@@ -2,8 +2,8 @@
 
 on:
   schedule:
-    - cron: '0 * * * *' # تشغيل تلقائي كل ساعة
-  workflow_dispatch: # زر للتشغيل اليدوي من GitHub
+    - cron: '0 18 * * *' # every day at 8 PM Cairo time (winter)
+  workflow_dispatch:
 
 jobs:
   run-publisher:
